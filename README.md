@@ -8,11 +8,11 @@
 
 ##### \- Course: Fundamentals of AI and ML
 
-##### \- Student Name: Bhavya Kushwaha
+##### \- Student Name: Altamash
 
-##### \- Registration Number: 25BSA10157
+##### \- Registration Number: 25BAC10010
 
-##### \- Institution: Vellore Institute of Technology Bhopal
+##### \- Institution: Vellore Institute of Technology Bhopal (VIT - BHOPAL)
 
 
 
@@ -672,17 +672,17 @@ spam-detection-analysis/
 
 
 
-\*\*\[Bhavya Kushwaha]\*\*
+\*\*\[Altamash]\*\*
 
-\- Registration Number: \[25BSA10157]
+\- Registration Number: \[25BAC10010]
 
 \- Course: Fundamentals of AI and ML
 
 \- Institution: VIT BHOPAL
 
-\- Email: \[bhavya.25bsa10157@vitbhopal.ac.in]
+\- Email: \[altamash.25bac10010@vitbhopal.ac.in]
 
-\- GitHub: \[github.com/webdevbhavya]
+\- GitHub: \[github.com/altamash70/Project_spam-detection-analysis]
 
 
 
@@ -702,5 +702,5 @@ This project is submitted as part of academic coursework at VIT and is for educa
 
 
 
-\*\*Last Updated\*\*: November 2025
+\*\*Last Updated\*\*: March 2026
 
